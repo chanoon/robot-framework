@@ -117,3 +117,6 @@ Latest execution result:
 7 tests, 7 passed, 0 failed
 ```
 
+## Author
+
+Created for learning Robot Framework Automation Testing.
