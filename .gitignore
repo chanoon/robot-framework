@@ -1,0 +1,22 @@
+# Robot Framework reports
+reports/
+output.xml
+log.html
+report.html
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
