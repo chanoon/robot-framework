@@ -120,3 +120,15 @@ Latest execution result:
 ## Author
 
 Created for learning Robot Framework Automation Testing.
+
+echo "# robot-framework" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/chanoon/robot-framework.git
+git push -u origin main
+
+git remote add origin https://github.com/chanoon/robot-framework.git
+git branch -M main
+git push -u origin main
